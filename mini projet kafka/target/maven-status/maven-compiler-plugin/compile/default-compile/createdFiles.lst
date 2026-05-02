@@ -1,0 +1,6 @@
+com\poslogpipeline\Main.class
+com\poslogpipeline\AppConfig.class
+com\poslogpipeline\SimulateurCaisse.class
+com\poslogpipeline\PosEvent.class
+com\poslogpipeline\DetecteurAnomalies.class
+com\poslogpipeline\ChiffreAffairesParVille.class
